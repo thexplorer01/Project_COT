@@ -2,20 +2,18 @@
 
 The notebook explores how worked examples affect responses to puzzles. It includes Python prompt helpers, API calls and an ipywidgets interface with a **Solve Puzzle** button.
 
-## Before running
+## Try the examples without an API key
 
-Use a private copy of the cleaned notebook. Revoke any key previously embedded in a notebook. Removing a value from the latest file leaves earlier commits intact.
-
-1. Create a Python environment and install the notebook dependencies.
-2. Supply `GROQ_API_KEY` through the kernel environment or your notebook host's secret manager. Keep it out of cells, outputs and commits.
-3. Check that the model identifier in both helpers is available to your account before sending a request.
+The key defaults to an empty string. Leave it blank to browse the examples without contacting Groq. The interactive demo shows the saved examples and skips the live answer. Existing notebook outputs are from earlier runs.
 
 ```bash
-python -m pip install notebook numpy matplotlib ipywidgets groq
+python -m pip install notebook numpy matplotlib ipywidgets
 python -m notebook Project_COT.ipynb
 ```
 
-Review the cells before running them. Some examples call the external service directly and can consume API quota. Use fictional puzzles without personal data.
+## Optional live answers
+
+Install the SDK with `python -m pip install groq` and set `GROQ_API_KEY` outside the notebook before starting the kernel. Keep the empty fallback unchanged. Check model availability before running the example cells, which can consume API quota.
 
 ## Status
 
